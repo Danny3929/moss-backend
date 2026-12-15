@@ -1,0 +1,27 @@
+# Secrets and per-machine config (tokens live here)
+config.json
+*.env
+.env*
+sessions.json
+vault*.json
+# Runtime data, logs, uploads and backups
+data/
+logs/
+backups/
+uploads/
+runner/
+scratch/
+tools/*.lnk*
+*.log
+*.bak
+*.bak-*
+*.bak*
+IMPROVEMENTS.json*
+state.json
+# Frontend build/static assets (backend repo only)
+public/
+# OS / editor
+Thumbs.db
+desktop.ini
+node_modules/
+vault.js
